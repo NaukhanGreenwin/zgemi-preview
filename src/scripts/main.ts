@@ -120,6 +120,8 @@ function pageMotion() {
     // count up
     gsap.utils.toArray<HTMLElement>('[data-count]').forEach((el) => {
       const end = parseFloat(el.dataset.count || '0');
+      // lock final width so the row never jumps while counting (tabular-nums + right-aligned digits)
+      el.style.display = 'inline-block'; el.style.textAlign = 'right'; el.style.minWidth = `${el.getBoundingClientRect().width}px`;
       const o = { v: 0 };
       gsap.to(o, { v: end, duration: 2, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 90%' }, onUpdate: () => { el.textContent = Math.round(o.v).toLocaleString('en-CA'); } });
     });
