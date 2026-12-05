@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import { u, company, offices, sectors } from '../data/site';
+---
+<Base title="Contact" description="Contact Zgemi: 100 Wilkinson Rd. Unit 18, Brampton, ON L6T 4Y9 · 905 454 0111 · info@zgemi.com.">
+  <section class="phero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href={u('')}>Home</a><span>/</span><span>Contact</span></nav>
+      <h1 class="display" data-split>Start a<br /><span style="color:var(--color-cu)">project.</span></h1>
+    </div>
+  </section>
+  <section class="sec light" data-shift style="padding-top:clamp(56px,8vw,120px)">
+    <div class="wrap grid-2">
+      <div style="display:grid;gap:28px;align-content:start">
+        <div><p class="eyebrow">Call</p><p class="h3" style="margin-top:10px"><a href={`tel:${company.phoneHref}`}>{company.phone}</a></p><p class="note">Toll free <a href={`tel:${company.tollFreeHref}`}>{company.tollFree}</a> · Fax {company.fax}</p></div>
+        <div><p class="eyebrow">Email</p><p class="h3" style="margin-top:10px"><a href={`mailto:${company.email}`}>{company.email}</a></p></div>
+        <div><p class="eyebrow">Visit</p><p style="margin-top:10px;font-size:18px">{offices[0].lines[0]}<br />{offices[0].lines[1]}</p><p class="note">{company.hours}</p></div>
+        <a class="link" href={u('locations/')}>All six offices →</a>
+      </div>
+      <form class="form" data-mailto={company.email} data-subject="Project enquiry">
+        <div class="field"><label for="name">Name</label><input id="name" name="name" required autocomplete="name" /></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email" /></div>
+        <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" /></div>
+        <div class="field"><label for="sector">Project type</label><select id="sector" name="sector">{sectors.map((s) => <option>{s.title}</option>)}<option>Other</option></select></div>
+        <div class="field"><label for="message">Tell us about the project</label><textarea id="message" name="message" required></textarea></div>
+        <p class="note">Nothing is sent from this page: the button opens your email app with the details filled in, addressed to {company.email}.</p>
+        <div><button class="btn" type="submit" data-magnetic>Prepare email</button></div>
+        <p class="form__ok" role="status">Your email app should open now. If it doesn’t, write to <a href={`mailto:${company.email}`}>{company.email}</a>.</p>
+      </form>
+    </div>
+  </section>
+</Base>

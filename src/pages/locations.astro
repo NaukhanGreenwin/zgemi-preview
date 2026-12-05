@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import { offices, company, u } from '../data/site';
+const regions = ['Greater Toronto & Hamilton Area', 'Eastern Ontario & Ottawa', 'Southwestern Ontario', 'Québec', 'Alberta', 'British Columbia', 'Atlantic & Prairie projects'];
+---
+<Base title="Locations & service areas" description="Zgemi offices in Brampton, Belleville, Ottawa, Montréal, Edmonton and Burnaby serve projects across Canada.">
+  <section class="phero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href={u('')}>Home</a><span>/</span><span>Locations</span></nav>
+      <h1 class="display" data-split>Coast to coast.</h1>
+      <p class="lead" style="margin-top:28px">Head office in Brampton, with offices in Belleville, Ottawa, Montréal, Edmonton and the Vancouver area. Our portfolio runs from St. John’s to Vancouver — including hotels in Kingston, Kitchener, Sarnia, Orillia and Regina.</p>
+    </div>
+  </section>
+  <section class="sec light" data-shift>
+    <div class="wrap">
+      <div class="offs">
+        {offices.map((o) => (
+          <div class="off" data-rv>
+            <p class="tag">{o.role}</p><h2 class="h3" style="font-size:clamp(1.6rem,1.2rem + 1.4vw,2.6rem)">{o.city}</h2>
+            <p>{o.lines[0]}<br />{o.lines[1]}</p>
+            {o.phone && <p><a href={`tel:+1${o.phone.replace(/\D/g, '').replace(/^1/, '')}`}>{o.phone}</a></p>}
+            {o.email && <p><a href={`mailto:${o.email}`}>{o.email}</a></p>}
+            <p><a class="link" style="font-size:14px" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(o.lines.join(', '))}`} target="_blank" rel="noopener">Map ↗</a></p>
+          </div>
+        ))}
+      </div>
+      <p class="note" style="margin-top:32px">Head office hours: {company.hours}. Toll free {company.tollFree} ({company.vanity}).</p>
+    </div>
+  </section>
+  <section class="sec">
+    <div class="wrap grid-2">
+      <div><p class="eyebrow">Where we’ve built</p><h2 class="h2" style="margin-top:18px" data-split>Projects across Canada — and beyond.</h2></div>
+      <ul class="idx">{regions.map((r, i) => <li><a href={u('projects/')}><small>{String(i + 1).padStart(2, '0')}</small><span>{r}</span><small>→</small></a></li>)}</ul>
+    </div>
+  </section>
+</Base>

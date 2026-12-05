@@ -1,0 +1,49 @@
+---
+import Base from '../layouts/Base.astro';
+import { u, company, capabilities } from '../data/site';
+const roles = ['Accounting','Administration','Designer','Estimating','Human Resources','Health and Safety','General','Procurement','Project Administrator','Project Coordinator','Project Manager','Site Coordinator','Site Supervisor'];
+---
+<Base title="Careers & subcontractors" description="Join the Zgemi team or apply as a subcontractor. Project managers, site supervisors, estimators, coordinators and trades.">
+  <section class="phero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href={u('')}>Home</a><span>/</span><span>Careers</span></nav>
+      <h1 class="display" data-split>Build a career<br />worth building.</h1>
+      <p class="lead" style="margin-top:28px">We value our people’s ideas and opinions, and work hard to provide a workplace that is safe, energetic and diverse.</p>
+    </div>
+  </section>
+  <section class="sec light" data-shift id="careers">
+    <div class="wrap grid-2">
+      <div>
+        <p class="eyebrow">Future employees</p>
+        <h2 class="h2" style="margin-top:18px">Apply to Zgemi</h2>
+        <p class="lead" style="margin-top:24px">Areas we hire for:</p>
+        <ul style="margin-top:16px;columns:2;column-gap:24px;color:#3d3a35">{roles.map((r) => <li>{r}</li>)}</ul>
+      </div>
+      <form class="form" data-mailto={company.email} data-subject="Career application" novalidate={false}>
+        <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" required autocomplete="name" /></div><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email" /></div><div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" required autocomplete="tel" /></div>
+        <div class="field"><label for="position">Position</label><select id="position" name="position">{roles.map((r) => <option>{r}</option>)}</select></div>
+        <div class="field"><label for="message">About you</label><textarea id="message" name="message"></textarea></div>
+        <p class="note">This opens your email app addressed to {company.email}. Attach your resume and cover letter there.</p>
+        <div><button class="btn" type="submit">Prepare email</button></div>
+        <p class="form__ok" role="status">Your email app should open now. If it doesn’t, write to <a href={`mailto:${company.email}`}>{company.email}</a>.</p>
+      </form>
+    </div>
+  </section>
+  <section class="sec" id="subcontractors">
+    <div class="wrap grid-2">
+      <div>
+        <p class="eyebrow">Subcontractors</p>
+        <h2 class="h2" style="margin-top:18px">Work with our sites</h2>
+        <p class="lead" style="margin-top:24px">We partner with WSIB-registered, insured trades across every division.</p>
+      </div>
+      <form class="form light" style="padding:clamp(24px,4vw,48px)" data-mailto={company.email} data-subject="Subcontractor application">
+        <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" required autocomplete="name" /></div><div class="field"><label for="company">Company</label><input id="company" name="company" type="text" required  /></div><div class="field"><label for="city">City</label><input id="city" name="city" type="text" required  /></div><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email" /></div><div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" required autocomplete="tel" /></div>
+        <div class="field"><label for="division">Division</label><select id="division" name="division">{capabilities.map((c) => <option>{c.name}</option>)}</select></div>
+        <div class="field"><label for="wsib">Registered with WSIB and insured?</label><select id="wsib" name="wsib"><option>Yes</option><option>No</option></select></div>
+        <div class="field"><label for="smsg">Message</label><textarea id="smsg" name="message"></textarea></div>
+        <div><button class="btn" type="submit">Prepare email</button></div>
+        <p class="form__ok" role="status">Your email app should open now. If it doesn’t, write to <a href={`mailto:${company.email}`}>{company.email}</a>.</p>
+      </form>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,46 @@
+---
+import Base from '../../layouts/Base.astro';
+import Img from '../../components/Img.astro';
+import { sectors, u } from '../../data/site';
+export function getStaticPaths() { return sectors.map((s, i) => ({ params: { slug: s.slug }, props: { s, next: sectors[(i + 1) % sectors.length] } })); }
+const { s, next } = Astro.props;
+const hero = s.cover;
+---
+<Base title={`${s.title} construction`} description={`${s.title}: ${s.intro}`}>
+  <section class="phero phero--img">
+    <div class="bg"><Img n={hero.n} w={hero.w} h={hero.h} alt="" sizes="100vw" eager /></div>
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href={u('')}>Home</a><span>/</span><a href={u('projects/')}>Projects</a><span>/</span><span>{s.title}</span></nav>
+      <p class="eyebrow in-fade">{s.kicker}</p>
+      <h1 class="display" style="margin-top:18px"><span class="in-rise"><span style="--d:80">{s.title}</span></span></h1>
+      <p class="lead in-fade" style="--d:300;margin-top:24px">{s.intro}</p>
+    </div>
+  </section>
+  <section class="sec--tight">
+    <div class="wrap">
+      {s.projects.length > 3 && (
+        <div class="idx" style="margin-bottom:64px" aria-label="Project index">
+          {s.projects.map((p, i) => <a href={`#p${i + 1}`}><small>{String(i + 1).padStart(2, '0')}</small><span>{p.title}</span><small>{p.scope}</small></a>)}
+        </div>
+      )}
+      {s.projects.map((p, i) => (
+        <article class="proj" id={`p${i + 1}`}>
+          <div class="proj__head" data-rv>
+            <p class="tag">{String(i + 1).padStart(2, '0')} · {s.title}</p>
+            <h2>{p.title}</h2>
+            {p.scope && <p>{p.scope}</p>}
+          </div>
+          <div class="proj__gal">
+            {p.images.map((im, j) => (<figure {...(j === 0 ? { "data-wipe": "" } : { "data-scale": "" })}><Img n={im.n} w={im.w} h={im.h} alt={`${p.title}${p.scope ? ' — ' + p.scope : ''}, photo ${j + 1}`} sizes={j === 0 ? '(min-width:1024px) 60vw, 100vw' : '(min-width:1024px) 20vw, 50vw'} /></figure>))}
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+  <section class="sec--tight rule">
+    <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-end">
+      <div><p class="eyebrow">Next sector</p><a href={u(`projects/${next.slug}/`)} class="h2" style="display:block;margin-top:16px">{next.title} →</a></div>
+      <a class="btn" href={u('contact/')} data-magnetic>Discuss a {s.title.toLowerCase()} project</a>
+    </div>
+  </section>
+</Base>

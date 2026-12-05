@@ -1,0 +1,26 @@
+---
+import { company, u, sectors, offices } from '../data/site';
+---
+<footer class="ftr" data-footer>
+  <div class="wrap">
+    <p class="eyebrow">Next project</p>
+    <h2 class="ftr__big" style="margin-top:20px" data-split>Let’s build<br />what’s next.</h2>
+    <div style="margin-top:40px;display:flex;flex-wrap:wrap;gap:12px">
+      <a class="btn" href={u('contact/')} data-magnetic>Start a project <svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5"/></svg></a>
+      <a class="btn btn--ghost" href={`tel:${company.phoneHref}`}>{company.phone}</a>
+    </div>
+    <div class="ftr__grid">
+      <div>
+        <p class="fh">Head office</p>
+        <p>{offices[0].lines[0]}<br />{offices[0].lines[1]}</p>
+        <p style="margin-top:12px">Tel <a href={`tel:${company.phoneHref}`}>{company.phone}</a> · Fax {company.fax}<br />Toll free <a href={`tel:${company.tollFreeHref}`}>{company.tollFree}</a><br /><a href={`mailto:${company.email}`}>{company.email}</a><br />{company.hours}</p>
+      </div>
+      <div><p class="fh">Sectors</p><ul>{sectors.map((s) => <li><a href={u(`projects/${s.slug}/`)}>{s.title}</a></li>)}</ul></div>
+      <div><p class="fh">Company</p><ul>
+        <li><a href={u('capabilities/')}>Capabilities</a></li><li><a href={u('about/')}>About</a></li><li><a href={u('locations/')}>Locations</a></li><li><a href={u('careers/')}>Careers</a></li><li><a href={u('careers/#subcontractors')}>Subcontractors</a></li><li><a href={u('contact/')}>Contact</a></li></ul></div>
+      <div><p class="fh">Follow</p><ul>{company.social.map((s) => <li><a href={s.href} rel="noopener" target="_blank">{s.name}</a></li>)}</ul></div>
+    </div>
+    <div class="ftr__logo" aria-hidden="true" data-depth="0.25"><img src={u('brand/logo-dim.svg')} alt="" width="534" height="177" loading="lazy" /></div>
+    <div class="ftr__base"><span>© {new Date().getFullYear()} Zgemi Inc. · Brampton, Ontario</span><span>Design preview — not the live site</span></div>
+  </div>
+</footer>

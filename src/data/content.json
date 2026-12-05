@@ -1,0 +1,2004 @@
+{
+ "sectors": [
+  {
+   "slug": "new-development",
+   "title": "New Development",
+   "kicker": "Ground-up, design–build",
+   "intro": "From empty lot to keys: hotels, retirement residences, office buildings and mixed-use — designed, permitted and built under one contract.",
+   "projects": [
+    {
+     "title": "Mix-Use Building",
+     "scope": "Complete design and build",
+     "images": [
+      {
+       "n": "new-development-00-0",
+       "w": 1600,
+       "h": 895
+      },
+      {
+       "n": "new-development-00-1",
+       "w": 1600,
+       "h": 895
+      },
+      {
+       "n": "new-development-00-2",
+       "w": 1600,
+       "h": 897
+      },
+      {
+       "n": "new-development-00-3",
+       "w": 1600,
+       "h": 897
+      }
+     ]
+    },
+    {
+     "title": "Holiday Inn Express",
+     "scope": "Complete design and build",
+     "images": [
+      {
+       "n": "new-development-01-0",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "n": "new-development-01-1",
+       "w": 1600,
+       "h": 886
+      },
+      {
+       "n": "new-development-01-2",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "n": "new-development-01-3",
+       "w": 1600,
+       "h": 900
+      }
+     ]
+    },
+    {
+     "title": "St. Thomas Retirement Residence",
+     "scope": "Complete design and build",
+     "images": [
+      {
+       "n": "new-development-02-0",
+       "w": 1024,
+       "h": 768
+      },
+      {
+       "n": "new-development-02-1",
+       "w": 1600,
+       "h": 873
+      },
+      {
+       "n": "new-development-02-2",
+       "w": 1024,
+       "h": 576
+      },
+      {
+       "n": "new-development-02-3",
+       "w": 1024,
+       "h": 576
+      }
+     ]
+    },
+    {
+     "title": "9 Woodlawn Office Building",
+     "scope": "Complete design and build",
+     "images": [
+      {
+       "n": "new-development-03-0",
+       "w": 1600,
+       "h": 1060
+      },
+      {
+       "n": "new-development-03-1",
+       "w": 1600,
+       "h": 987
+      },
+      {
+       "n": "new-development-03-2",
+       "w": 1600,
+       "h": 979
+      },
+      {
+       "n": "new-development-03-3",
+       "w": 1600,
+       "h": 1060
+      }
+     ]
+    },
+    {
+     "title": "Senior’s Residence",
+     "scope": "Complete design and build",
+     "images": [
+      {
+       "n": "new-development-04-0",
+       "w": 1600,
+       "h": 732
+      }
+     ]
+    },
+    {
+     "title": "Pioneer Gas Station / McDonald's",
+     "scope": "Complete design and build",
+     "images": [
+      {
+       "n": "new-development-05-0",
+       "w": 1600,
+       "h": 990
+      },
+      {
+       "n": "new-development-05-1",
+       "w": 1600,
+       "h": 1067
+      }
+     ]
+    }
+   ],
+   "cover": {
+    "n": "new-development-03-0",
+    "w": 1600,
+    "h": 1060
+   }
+  },
+  {
+   "slug": "hospitality",
+   "title": "Hospitality",
+   "kicker": "Hotels & resorts",
+   "intro": "Guest suites, corridors, lobbies, restaurants and event space for Canada’s hotel brands — renovated floor by floor while the property keeps trading.",
+   "projects": [
+    {
+     "title": "Four Points to Marriott Convention (Kingston)",
+     "scope": "Upgrading rooms, public spaces, dining, and event areas to luxury standards",
+     "images": [
+      {
+       "n": "hospitality-00-0",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "hospitality-00-1",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "hospitality-00-2",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "hospitality-00-3",
+       "w": 1600,
+       "h": 1067
+      }
+     ]
+    },
+    {
+     "title": "DoubleTree & Home 2 (Kitchener)",
+     "scope": "The project includes a 3-story addition, hotel room renovations, new amenities, and full interior and exterior upgrades",
+     "images": [
+      {
+       "n": "hospitality-01-0",
+       "w": 1350,
+       "h": 1080
+      },
+      {
+       "n": "hospitality-01-1",
+       "w": 1350,
+       "h": 1080
+      },
+      {
+       "n": "hospitality-01-2",
+       "w": 1350,
+       "h": 1080
+      },
+      {
+       "n": "hospitality-01-3",
+       "w": 1350,
+       "h": 1080
+      }
+     ]
+    },
+    {
+     "title": "Curio Collection by Hilton (Toronto)",
+     "scope": "Hotel Renovation / Elevated with brand-new elevators and meeting rooms",
+     "images": [
+      {
+       "n": "hospitality-02-0",
+       "w": 1380,
+       "h": 1080
+      },
+      {
+       "n": "hospitality-02-1",
+       "w": 1350,
+       "h": 1080
+      },
+      {
+       "n": "hospitality-02-2",
+       "w": 1350,
+       "h": 1080
+      },
+      {
+       "n": "hospitality-02-3",
+       "w": 1350,
+       "h": 1080
+      }
+     ]
+    },
+    {
+     "title": "Town Inn Suites (Toronto)",
+     "scope": "A sophisticated renovation of guest units, along with upgraded meeting rooms and public washrooms",
+     "images": [
+      {
+       "n": "hospitality-03-0",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "hospitality-03-1",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "n": "hospitality-03-2",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "n": "hospitality-03-3",
+       "w": 1600,
+       "h": 900
+      }
+     ]
+    },
+    {
+     "title": "The Renoir (Newmarket)",
+     "scope": "Lounge, bar and dining room upgrade",
+     "images": [
+      {
+       "n": "hospitality-04-0",
+       "w": 1350,
+       "h": 1080
+      },
+      {
+       "n": "hospitality-04-1",
+       "w": 1350,
+       "h": 1080
+      },
+      {
+       "n": "hospitality-04-2",
+       "w": 1350,
+       "h": 1080
+      },
+      {
+       "n": "hospitality-04-3",
+       "w": 800,
+       "h": 533
+      }
+     ]
+    },
+    {
+     "title": "Four Points – Point Edward (Sarnia)",
+     "scope": "Interior Renovation / Exterior Works, and Landscaping",
+     "images": [
+      {
+       "n": "hospitality-05-0",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "hospitality-05-1",
+       "w": 1600,
+       "h": 1165
+      },
+      {
+       "n": "hospitality-05-2",
+       "w": 844,
+       "h": 625
+      },
+      {
+       "n": "hospitality-05-3",
+       "w": 1600,
+       "h": 1200
+      }
+     ]
+    },
+    {
+     "title": "Four Points by Sheraton (Mississauga)",
+     "scope": "Interior Renovation",
+     "images": [
+      {
+       "n": "hospitality-06-0",
+       "w": 1085,
+       "h": 629
+      },
+      {
+       "n": "hospitality-06-1",
+       "w": 1117,
+       "h": 635
+      },
+      {
+       "n": "hospitality-06-2",
+       "w": 1089,
+       "h": 626
+      },
+      {
+       "n": "hospitality-06-3",
+       "w": 1091,
+       "h": 634
+      }
+     ]
+    },
+    {
+     "title": "The Champlain Waterfront Hotel – Orillia",
+     "scope": "Elevator Addition",
+     "images": [
+      {
+       "n": "hospitality-07-0",
+       "w": 1536,
+       "h": 1202
+      },
+      {
+       "n": "hospitality-07-1",
+       "w": 1160,
+       "h": 1024
+      },
+      {
+       "n": "hospitality-07-2",
+       "w": 1269,
+       "h": 1024
+      },
+      {
+       "n": "hospitality-07-3",
+       "w": 1600,
+       "h": 1268
+      }
+     ]
+    },
+    {
+     "title": "Hyatt – Vancouver",
+     "scope": "Complete Suite / Hallway Renovation",
+     "images": [
+      {
+       "n": "hospitality-08-0",
+       "w": 1600,
+       "h": 901
+      },
+      {
+       "n": "hospitality-08-1",
+       "w": 1600,
+       "h": 1077
+      },
+      {
+       "n": "hospitality-08-2",
+       "w": 1600,
+       "h": 899
+      },
+      {
+       "n": "hospitality-08-3",
+       "w": 1600,
+       "h": 901
+      }
+     ]
+    },
+    {
+     "title": "W Hotel – Toronto",
+     "scope": "Complete Suite / Common Area Renovation",
+     "images": [
+      {
+       "n": "hospitality-09-0",
+       "w": 1600,
+       "h": 1066
+      },
+      {
+       "n": "hospitality-09-1",
+       "w": 1600,
+       "h": 1066
+      },
+      {
+       "n": "hospitality-09-2",
+       "w": 1600,
+       "h": 1066
+      },
+      {
+       "n": "hospitality-09-3",
+       "w": 1600,
+       "h": 995
+      }
+     ]
+    },
+    {
+     "title": "Fairmont – Vancouver",
+     "scope": "Complete Suite / Hallway Renovation",
+     "images": [
+      {
+       "n": "hospitality-10-0",
+       "w": 1440,
+       "h": 612
+      },
+      {
+       "n": "hospitality-10-1",
+       "w": 1440,
+       "h": 612
+      },
+      {
+       "n": "hospitality-10-2",
+       "w": 1440,
+       "h": 612
+      },
+      {
+       "n": "hospitality-10-3",
+       "w": 1440,
+       "h": 612
+      }
+     ]
+    },
+    {
+     "title": "Delta – St John’s",
+     "scope": "Complete Suite / Hallway Renovation",
+     "images": [
+      {
+       "n": "hospitality-11-0",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "hospitality-11-1",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "hospitality-11-2",
+       "w": 1600,
+       "h": 1067
+      }
+     ]
+    },
+    {
+     "title": "Embassy Suites Airport",
+     "scope": "Complete Suite / Hallway / Lobby Area Renovation",
+     "images": [
+      {
+       "n": "hospitality-12-0",
+       "w": 1600,
+       "h": 1066
+      },
+      {
+       "n": "hospitality-12-1",
+       "w": 960,
+       "h": 640
+      },
+      {
+       "n": "hospitality-12-2",
+       "w": 960,
+       "h": 640
+      },
+      {
+       "n": "hospitality-12-3",
+       "w": 1600,
+       "h": 1066
+      }
+     ]
+    },
+    {
+     "title": "Delta – Regina",
+     "scope": "Complete Suite / Hallway Renovation",
+     "images": [
+      {
+       "n": "hospitality-13-0",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "hospitality-13-1",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "hospitality-13-2",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "hospitality-13-3",
+       "w": 1600,
+       "h": 1067
+      }
+     ]
+    },
+    {
+     "title": "Four Points",
+     "scope": "Exterior renovation / Complete Suite, Hallway, Lobby Renovation",
+     "images": [
+      {
+       "n": "hospitality-14-0",
+       "w": 1000,
+       "h": 666
+      },
+      {
+       "n": "hospitality-14-1",
+       "w": 773,
+       "h": 530
+      },
+      {
+       "n": "hospitality-14-2",
+       "w": 1024,
+       "h": 683
+      },
+      {
+       "n": "hospitality-14-3",
+       "w": 1024,
+       "h": 683
+      }
+     ]
+    },
+    {
+     "title": "Marriott",
+     "scope": "Tension Cable Repair",
+     "images": [
+      {
+       "n": "hospitality-15-0",
+       "w": 1500,
+       "h": 1035
+      },
+      {
+       "n": "hospitality-15-1",
+       "w": 1392,
+       "h": 863
+      },
+      {
+       "n": "hospitality-15-2",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "n": "hospitality-15-3",
+       "w": 1600,
+       "h": 900
+      }
+     ]
+    }
+   ],
+   "cover": {
+    "n": "hospitality-02-0",
+    "w": 1380,
+    "h": 1080
+   }
+  },
+  {
+   "slug": "commercial",
+   "title": "Commercial",
+   "kicker": "Offices, clinics & industrial",
+   "intro": "Workplace relocations, dental and medical clinics, industrial fit-outs, presentation centres and site works for owners who need it done right the first time.",
+   "projects": [
+    {
+     "title": "Corporate Office – Toronto",
+     "scope": "Office Relocation & Workplace Modernization",
+     "images": [
+      {
+       "n": "commercial-00-0",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "commercial-00-1",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "commercial-00-2",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "commercial-00-3",
+       "w": 1600,
+       "h": 1067
+      }
+     ]
+    },
+    {
+     "title": "Penthouse – Ottawa",
+     "scope": "Structural Restoration & Interior Renovation",
+     "images": [
+      {
+       "n": "commercial-01-0",
+       "w": 1440,
+       "h": 1080
+      },
+      {
+       "n": "commercial-01-1",
+       "w": 1440,
+       "h": 1080
+      },
+      {
+       "n": "commercial-01-2",
+       "w": 1440,
+       "h": 1080
+      },
+      {
+       "n": "commercial-01-3",
+       "w": 1440,
+       "h": 1080
+      }
+     ]
+    },
+    {
+     "title": "Industrial Facility – Markham",
+     "scope": "Industrial Interior Fit-Out",
+     "images": [
+      {
+       "n": "commercial-02-0",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "commercial-02-1",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "commercial-02-2",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "commercial-02-3",
+       "w": 1600,
+       "h": 1200
+      }
+     ]
+    },
+    {
+     "title": "Industrial Facility – Burlington",
+     "scope": "Industrial Interior Fit-Out",
+     "images": [
+      {
+       "n": "commercial-03-0",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "commercial-03-1",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "commercial-03-2",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "commercial-03-3",
+       "w": 1600,
+       "h": 1200
+      }
+     ]
+    },
+    {
+     "title": "Law Office – Mississauga",
+     "scope": "Interior Fit Out",
+     "images": [
+      {
+       "n": "commercial-04-0",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "commercial-04-1",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "commercial-04-2",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "commercial-04-3",
+       "w": 1600,
+       "h": 1200
+      }
+     ]
+    },
+    {
+     "title": "Retail Fit-Out – Toronto",
+     "scope": "Multi-Tenant Retail Interior Fit-Out",
+     "images": [
+      {
+       "n": "commercial-05-0",
+       "w": 1350,
+       "h": 1080
+      },
+      {
+       "n": "commercial-05-1",
+       "w": 1600,
+       "h": 1344
+      },
+      {
+       "n": "commercial-05-2",
+       "w": 1350,
+       "h": 1080
+      },
+      {
+       "n": "commercial-05-3",
+       "w": 1350,
+       "h": 1080
+      }
+     ]
+    },
+    {
+     "title": "Amica Credit Mills – Mississauga",
+     "scope": "Presentation Centre – Interior Alterations",
+     "images": [
+      {
+       "n": "commercial-06-0",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "commercial-06-1",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "commercial-06-2",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "commercial-06-3",
+       "w": 1600,
+       "h": 1067
+      }
+     ]
+    },
+    {
+     "title": "Scientific Workplace Modernization – Mississauga",
+     "scope": "Corporate Interior Renovation",
+     "images": [
+      {
+       "n": "commercial-07-0",
+       "w": 1350,
+       "h": 1080
+      },
+      {
+       "n": "commercial-07-1",
+       "w": 1350,
+       "h": 1080
+      },
+      {
+       "n": "commercial-07-2",
+       "w": 1350,
+       "h": 1080
+      },
+      {
+       "n": "commercial-07-3",
+       "w": 1350,
+       "h": 1080
+      }
+     ]
+    },
+    {
+     "title": "Amica Glen Abbey – Oakville",
+     "scope": "Presentation Centre – Interior Alterations",
+     "images": [
+      {
+       "n": "commercial-08-0",
+       "w": 1350,
+       "h": 1080
+      },
+      {
+       "n": "commercial-08-1",
+       "w": 1350,
+       "h": 1080
+      },
+      {
+       "n": "commercial-08-2",
+       "w": 1350,
+       "h": 1080
+      },
+      {
+       "n": "commercial-08-3",
+       "w": 1350,
+       "h": 1080
+      }
+     ]
+    },
+    {
+     "title": "Meeting Room – Guelph",
+     "scope": "A modernization of a ministry meeting room",
+     "images": [
+      {
+       "n": "commercial-09-0",
+       "w": 1350,
+       "h": 1080
+      },
+      {
+       "n": "commercial-09-1",
+       "w": 1350,
+       "h": 1080
+      },
+      {
+       "n": "commercial-09-2",
+       "w": 1350,
+       "h": 1080
+      },
+      {
+       "n": "commercial-09-3",
+       "w": 1350,
+       "h": 1080
+      }
+     ]
+    },
+    {
+     "title": "Toys R Us – Scarborough",
+     "scope": "New Interior Store Fit-Up",
+     "images": [
+      {
+       "n": "commercial-10-0",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "commercial-10-1",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "commercial-10-2",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "commercial-10-3",
+       "w": 1600,
+       "h": 1200
+      }
+     ]
+    },
+    {
+     "title": "Beaubien Garnier Dentist Clinic – Montreal",
+     "scope": "Complete interior renovation",
+     "images": [
+      {
+       "n": "commercial-11-0",
+       "w": 1536,
+       "h": 1351
+      },
+      {
+       "n": "commercial-11-1",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "commercial-11-2",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "commercial-11-3",
+       "w": 1600,
+       "h": 1200
+      }
+     ]
+    },
+    {
+     "title": "IHOP – Belleville",
+     "scope": "Concrete / exterior and interior works",
+     "images": [
+      {
+       "n": "commercial-12-0",
+       "w": 1600,
+       "h": 1238
+      },
+      {
+       "n": "commercial-12-1",
+       "w": 1600,
+       "h": 1077
+      },
+      {
+       "n": "commercial-12-2",
+       "w": 1600,
+       "h": 1062
+      },
+      {
+       "n": "commercial-12-3",
+       "w": 1600,
+       "h": 1041
+      }
+     ]
+    },
+    {
+     "title": "2233 – 2235 Hurontario St, Mississauga",
+     "scope": "Corridor and lobby renovation",
+     "images": [
+      {
+       "n": "commercial-13-0",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "commercial-13-1",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "commercial-13-2",
+       "w": 1600,
+       "h": 1238
+      },
+      {
+       "n": "commercial-13-3",
+       "w": 1600,
+       "h": 1178
+      }
+     ]
+    },
+    {
+     "title": "Smile Center Dentistry",
+     "scope": "Complete interior renovation",
+     "images": [
+      {
+       "n": "commercial-14-0",
+       "w": 1024,
+       "h": 683
+      },
+      {
+       "n": "commercial-14-1",
+       "w": 1024,
+       "h": 683
+      },
+      {
+       "n": "commercial-14-2",
+       "w": 1024,
+       "h": 695
+      }
+     ]
+    },
+    {
+     "title": "Sirius Computer Solutions",
+     "scope": "Complete office renovation",
+     "images": [
+      {
+       "n": "commercial-15-0",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "commercial-15-1",
+       "w": 1600,
+       "h": 1066
+      },
+      {
+       "n": "commercial-15-2",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "commercial-15-3",
+       "w": 1600,
+       "h": 1067
+      }
+     ]
+    },
+    {
+     "title": "Venus Beauty Supplies",
+     "scope": "Complete office renovation",
+     "images": [
+      {
+       "n": "commercial-16-0",
+       "w": 1600,
+       "h": 1068
+      },
+      {
+       "n": "commercial-16-1",
+       "w": 1600,
+       "h": 1090
+      },
+      {
+       "n": "commercial-16-2",
+       "w": 1600,
+       "h": 1110
+      }
+     ]
+    },
+    {
+     "title": "62-66 Overlea Blvd. Toronto",
+     "scope": "Extension to existing buildings, Site Servicing & Exterior improvement",
+     "images": [
+      {
+       "n": "commercial-17-0",
+       "w": 1600,
+       "h": 879
+      },
+      {
+       "n": "commercial-17-1",
+       "w": 1600,
+       "h": 902
+      }
+     ]
+    },
+    {
+     "title": "PFAFF",
+     "scope": "Parking lot Extension",
+     "images": [
+      {
+       "n": "commercial-18-0",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "commercial-18-1",
+       "w": 1600,
+       "h": 901
+      },
+      {
+       "n": "commercial-18-2",
+       "w": 1600,
+       "h": 901
+      },
+      {
+       "n": "commercial-18-3",
+       "w": 1600,
+       "h": 901
+      }
+     ]
+    },
+    {
+     "title": "Brampton City Hall",
+     "scope": "Main entrance door replacement and accessibility improvements",
+     "images": [
+      {
+       "n": "commercial-19-0",
+       "w": 1600,
+       "h": 915
+      },
+      {
+       "n": "commercial-19-1",
+       "w": 1600,
+       "h": 915
+      },
+      {
+       "n": "commercial-19-2",
+       "w": 1600,
+       "h": 915
+      },
+      {
+       "n": "commercial-19-3",
+       "w": 1600,
+       "h": 915
+      }
+     ]
+    },
+    {
+     "title": "Belleville Gas Station",
+     "scope": "Gas tank replacement",
+     "images": [
+      {
+       "n": "commercial-20-0",
+       "w": 1536,
+       "h": 1100
+      },
+      {
+       "n": "commercial-20-1",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "commercial-20-2",
+       "w": 1600,
+       "h": 1200
+      }
+     ]
+    }
+   ],
+   "cover": {
+    "n": "commercial-09-0",
+    "w": 1350,
+    "h": 1080
+   }
+  },
+  {
+   "slug": "institutional",
+   "title": "Institutional",
+   "kicker": "Public, health & education",
+   "intro": "Community centres, student and retirement residences, healthcare offices, labs and heritage buildings — delivered around people who can’t move out.",
+   "projects": [
+    {
+     "title": "Community Centre – Toronto",
+     "scope": "Comprehensive Building Redevelopment",
+     "images": [
+      {
+       "n": "institutional-00-0",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "institutional-00-1",
+       "w": 1600,
+       "h": 898
+      },
+      {
+       "n": "institutional-00-2",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "institutional-00-3",
+       "w": 1600,
+       "h": 1200
+      }
+     ]
+    },
+    {
+     "title": "Student Residence – Ottawa",
+     "scope": "Interior Modernization & Lifestyle Amenity Development",
+     "images": [
+      {
+       "n": "institutional-01-0",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "institutional-01-1",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "institutional-01-2",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "institutional-01-3",
+       "w": 1600,
+       "h": 1200
+      }
+     ]
+    },
+    {
+     "title": "Retirement Residence – Mississauga",
+     "scope": "Interior Fit-Out & Architectural Upgrades",
+     "images": [
+      {
+       "n": "institutional-02-0",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "institutional-02-1",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "institutional-02-2",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "institutional-02-3",
+       "w": 1600,
+       "h": 1067
+      }
+     ]
+    },
+    {
+     "title": "Thermo Fisher Scientific – Mississauga",
+     "scope": "Interior Renovation",
+     "images": [
+      {
+       "n": "institutional-03-0",
+       "w": 1080,
+       "h": 1350
+      },
+      {
+       "n": "institutional-03-1",
+       "w": 1080,
+       "h": 1350
+      },
+      {
+       "n": "institutional-03-2",
+       "w": 1080,
+       "h": 1350
+      },
+      {
+       "n": "institutional-03-3",
+       "w": 1080,
+       "h": 1350
+      }
+     ]
+    },
+    {
+     "title": "Hennick Bridgepoint Hospital – Toronto",
+     "scope": "Office Spaces Renovation",
+     "images": [
+      {
+       "n": "institutional-04-0",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "institutional-04-1",
+       "w": 1600,
+       "h": 1210
+      },
+      {
+       "n": "institutional-04-2",
+       "w": 1600,
+       "h": 1254
+      },
+      {
+       "n": "institutional-04-3",
+       "w": 1600,
+       "h": 1200
+      }
+     ]
+    },
+    {
+     "title": "Historical Building",
+     "scope": "Renovation",
+     "images": [
+      {
+       "n": "institutional-05-0",
+       "w": 1600,
+       "h": 1201
+      },
+      {
+       "n": "institutional-05-1",
+       "w": 1600,
+       "h": 1199
+      },
+      {
+       "n": "institutional-05-2",
+       "w": 1600,
+       "h": 1199
+      },
+      {
+       "n": "institutional-05-3",
+       "w": 1600,
+       "h": 1200
+      }
+     ]
+    },
+    {
+     "title": "Sayeda Khadija Centre",
+     "scope": "Ceramic wall and heated floors installation",
+     "images": [
+      {
+       "n": "institutional-06-0",
+       "w": 1600,
+       "h": 1000
+      },
+      {
+       "n": "institutional-06-1",
+       "w": 1600,
+       "h": 975
+      }
+     ]
+    },
+    {
+     "title": "Turkish Consulate",
+     "scope": "Interior Lobby and office space renovation",
+     "images": [
+      {
+       "n": "institutional-07-0",
+       "w": 1280,
+       "h": 960
+      },
+      {
+       "n": "institutional-07-1",
+       "w": 1280,
+       "h": 960
+      }
+     ]
+    }
+   ],
+   "cover": {
+    "n": "institutional-00-0",
+    "w": 1600,
+    "h": 1067
+   }
+  },
+  {
+   "slug": "residential",
+   "title": "Residential",
+   "kicker": "Custom homes & multi-residential",
+   "intro": "Historic homes, additions and custom builds, plus suite, common-area, pool and lobby renovations across multi-residential buildings.",
+   "projects": [
+    {
+     "title": "Custom home",
+     "scope": "Historic Home, Interior Renovation",
+     "images": [
+      {
+       "n": "residential-00-0",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "residential-00-1",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "residential-00-2",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "residential-00-3",
+       "w": 1600,
+       "h": 1200
+      }
+     ]
+    },
+    {
+     "title": "Custom home",
+     "scope": "Structural work",
+     "images": [
+      {
+       "n": "residential-01-0",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "n": "residential-01-1",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "n": "residential-01-2",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "n": "residential-01-3",
+       "w": 1600,
+       "h": 900
+      }
+     ]
+    },
+    {
+     "title": "Custom home",
+     "scope": "Interior and Exterior Alterations",
+     "images": [
+      {
+       "n": "residential-02-0",
+       "w": 1288,
+       "h": 858
+      },
+      {
+       "n": "residential-02-1",
+       "w": 1383,
+       "h": 925
+      },
+      {
+       "n": "residential-02-2",
+       "w": 1289,
+       "h": 859
+      },
+      {
+       "n": "residential-02-3",
+       "w": 1288,
+       "h": 857
+      }
+     ]
+    },
+    {
+     "title": "Custom home",
+     "scope": "Interior and Exterior Alterations",
+     "images": [
+      {
+       "n": "residential-03-0",
+       "w": 1600,
+       "h": 2000
+      },
+      {
+       "n": "residential-03-1",
+       "w": 1391,
+       "h": 930
+      },
+      {
+       "n": "residential-03-2",
+       "w": 1600,
+       "h": 2400
+      }
+     ]
+    },
+    {
+     "title": "Custom home",
+     "scope": "Home Renovation & Expansion Project",
+     "images": [
+      {
+       "n": "residential-04-0",
+       "w": 1350,
+       "h": 1080
+      },
+      {
+       "n": "residential-04-1",
+       "w": 1600,
+       "h": 1085
+      },
+      {
+       "n": "residential-04-2",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "residential-04-3",
+       "w": 1600,
+       "h": 962
+      }
+     ]
+    },
+    {
+     "title": "Custom home",
+     "scope": "Complete Design and Build",
+     "images": [
+      {
+       "n": "residential-05-0",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "residential-05-1",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "residential-05-2",
+       "w": 1600,
+       "h": 1144
+      }
+     ]
+    },
+    {
+     "title": "Custom home",
+     "scope": "Complete Design and Build",
+     "images": [
+      {
+       "n": "residential-06-0",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "residential-06-1",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "residential-06-2",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "residential-06-3",
+       "w": 1600,
+       "h": 1067
+      }
+     ]
+    },
+    {
+     "title": "Multi-residential",
+     "scope": "Complete Suite Renovation",
+     "images": [
+      {
+       "n": "residential-07-0",
+       "w": 1024,
+       "h": 683
+      },
+      {
+       "n": "residential-07-1",
+       "w": 1024,
+       "h": 683
+      },
+      {
+       "n": "residential-07-2",
+       "w": 1024,
+       "h": 683
+      },
+      {
+       "n": "residential-07-3",
+       "w": 1024,
+       "h": 683
+      }
+     ]
+    },
+    {
+     "title": "Multi-residential",
+     "scope": "Complete Suite Renovation",
+     "images": [
+      {
+       "n": "residential-08-0",
+       "w": 1600,
+       "h": 1120
+      },
+      {
+       "n": "residential-08-1",
+       "w": 1600,
+       "h": 1081
+      },
+      {
+       "n": "residential-08-2",
+       "w": 1600,
+       "h": 1138
+      },
+      {
+       "n": "residential-08-3",
+       "w": 1600,
+       "h": 1104
+      }
+     ]
+    },
+    {
+     "title": "Multi-residential",
+     "scope": "Complete suite and common area renovation",
+     "images": [
+      {
+       "n": "residential-09-0",
+       "w": 1024,
+       "h": 683
+      },
+      {
+       "n": "residential-09-1",
+       "w": 1024,
+       "h": 703
+      },
+      {
+       "n": "residential-09-2",
+       "w": 1024,
+       "h": 703
+      },
+      {
+       "n": "residential-09-3",
+       "w": 1024,
+       "h": 683
+      }
+     ]
+    },
+    {
+     "title": "Multi-residential",
+     "scope": "Complete suite and common area renovation",
+     "images": [
+      {
+       "n": "residential-10-0",
+       "w": 1600,
+       "h": 1083
+      },
+      {
+       "n": "residential-10-1",
+       "w": 1600,
+       "h": 1066
+      },
+      {
+       "n": "residential-10-2",
+       "w": 1600,
+       "h": 1066
+      },
+      {
+       "n": "residential-10-3",
+       "w": 1600,
+       "h": 1066
+      }
+     ]
+    },
+    {
+     "title": "Multi-residential",
+     "scope": "Complete Suite Renovation",
+     "images": [
+      {
+       "n": "residential-11-0",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "residential-11-1",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "residential-11-2",
+       "w": 1600,
+       "h": 1067
+      },
+      {
+       "n": "residential-11-3",
+       "w": 1600,
+       "h": 1067
+      }
+     ]
+    },
+    {
+     "title": "Common area",
+     "scope": "Pool Refinishing",
+     "images": [
+      {
+       "n": "residential-12-0",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "n": "residential-12-1",
+       "w": 1600,
+       "h": 900
+      }
+     ]
+    },
+    {
+     "title": "Common area",
+     "scope": "Gym and pool Renovation",
+     "images": [
+      {
+       "n": "residential-13-0",
+       "w": 1600,
+       "h": 1052
+      },
+      {
+       "n": "residential-13-1",
+       "w": 1600,
+       "h": 1052
+      }
+     ]
+    },
+    {
+     "title": "Common area",
+     "scope": "Lobby Renovation",
+     "images": [
+      {
+       "n": "residential-14-0",
+       "w": 1457,
+       "h": 1281
+      },
+      {
+       "n": "residential-14-1",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "residential-14-2",
+       "w": 1024,
+       "h": 768
+      }
+     ]
+    }
+   ],
+   "cover": {
+    "n": "residential-06-0",
+    "w": 1600,
+    "h": 1067
+   }
+  },
+  {
+   "slug": "retail",
+   "title": "Retail",
+   "kicker": "Storefronts & fit-ups",
+   "intro": "New store fit-ups and storefront renovations that open on schedule and on brand.",
+   "projects": [
+    {
+     "title": "Toys R Us – Lawrence Av. West, Toronto",
+     "scope": "New interior store fit-up",
+     "images": [
+      {
+       "n": "retail-00-0",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "retail-00-1",
+       "w": 1600,
+       "h": 974
+      },
+      {
+       "n": "retail-00-2",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "n": "retail-00-3",
+       "w": 1600,
+       "h": 1200
+      }
+     ]
+    },
+    {
+     "title": "Má Cannabis",
+     "scope": "Complete store front renovation",
+     "images": [
+      {
+       "n": "retail-01-0",
+       "w": 1600,
+       "h": 1066
+      },
+      {
+       "n": "retail-01-1",
+       "w": 1600,
+       "h": 1143
+      },
+      {
+       "n": "retail-01-2",
+       "w": 1600,
+       "h": 1066
+      },
+      {
+       "n": "retail-01-3",
+       "w": 1600,
+       "h": 1127
+      }
+     ]
+    },
+    {
+     "title": "Rogers Canada",
+     "scope": "Complete unit renovation",
+     "images": [
+      {
+       "n": "retail-02-0",
+       "w": 1600,
+       "h": 1129
+      },
+      {
+       "n": "retail-02-1",
+       "w": 1600,
+       "h": 1056
+      }
+     ]
+    }
+   ],
+   "cover": {
+    "n": "retail-01-0",
+    "w": 1600,
+    "h": 1066
+   }
+  },
+  {
+   "slug": "international",
+   "title": "International",
+   "kicker": "Beyond Canada",
+   "intro": "Complete design and build work outside Canada, carrying the same project management discipline abroad.",
+   "projects": [
+    {
+     "title": "Kackar Hotel",
+     "scope": "Complete Design and Build",
+     "images": [
+      {
+       "n": "international-00-0",
+       "w": 716,
+       "h": 404
+      },
+      {
+       "n": "international-00-1",
+       "w": 716,
+       "h": 404
+      },
+      {
+       "n": "international-00-2",
+       "w": 716,
+       "h": 404
+      },
+      {
+       "n": "international-00-3",
+       "w": 716,
+       "h": 404
+      }
+     ]
+    }
+   ],
+   "cover": {
+    "n": "international-00-0",
+    "w": 716,
+    "h": 404
+   }
+  }
+ ],
+ "capabilities": [
+  {
+   "name": "General Requirements",
+   "items": [
+    "Construction Equipment, sales, leasing Repairs & Rentals",
+    "Temporary Site Services",
+    "Winter Heat & Protection",
+    "Temporary Electricity Set Up",
+    "Temporary Telephone",
+    "Temporary Water & Sanitary",
+    "Carpenter",
+    "Labourers",
+    "Site Security",
+    "Health and Safety",
+    "First Aid & Safety Supplies",
+    "Debris Control",
+    "Final Cleaning"
+   ]
+  },
+  {
+   "name": "Site Construction",
+   "items": [
+    "Demolition",
+    "Earthwork",
+    "Excavation & Back Fill",
+    "Site Servicing & Erosion Control",
+    "Asphalt paving",
+    "Foundation & Load bearing Elements",
+    "Landscape & River Rock",
+    "Irrigation",
+    "Wood Fence and site furniture"
+   ]
+  },
+  {
+   "name": "Concrete",
+   "items": [
+    "Concrete Cutting and Scanning",
+    "Concrete Formwork",
+    "Concrete reinforcement",
+    "Sidewalk, Curbs and Garbage Concrete Pad",
+    "Concrete Foundation Work",
+    "New slab on grade at corridors",
+    "Precast Concrete",
+    "Precast Concrete Unit Paving",
+    "Cementitious Decks",
+    "Grouts",
+    "Concrete Restoration & Cleaning",
+    "Balcony Restoration"
+   ]
+  },
+  {
+   "name": "Masonry",
+   "items": [
+    "Stone Works",
+    "Masonry Restoration & Cleaning"
+   ]
+  },
+  {
+   "name": "Metals",
+   "items": [
+    "Structural Metal Framing",
+    "Metal Decking",
+    "Cold Formed Metal Framing",
+    "Expansion Control",
+    "Metal Restoration & Cleaning"
+   ]
+  },
+  {
+   "name": "Wood and Plastics",
+   "items": [
+    "Rough Carpentry",
+    "Finish Carpentry",
+    "Wood Treatment",
+    "Wood Restoration & Cleaning"
+   ]
+  },
+  {
+   "name": "Thermal and Moisture",
+   "items": [
+    "Waterproofing",
+    "Insulation/ EIFS",
+    "Shingles & Roofing Tiles",
+    "Roofing & Siding",
+    "Membrane roofing",
+    "Flashing & sheet metal",
+    "Fire & Smoke protection",
+    "Joint Sealant / Caulking"
+   ]
+  },
+  {
+   "name": "Doors and Windows",
+   "items": [
+    "Door & Window Installation",
+    "Metal Door & Frames",
+    "Wood & Plastic Doors",
+    "Special Doors",
+    "Entrances & Storefronts",
+    "Metal & Plastic Windows",
+    "Skylights",
+    "Hardware",
+    "Electro Magnetic Hardware/ Door Operator",
+    "Glazing",
+    "Glazed Curtain Wall"
+   ]
+  },
+  {
+   "name": "Finishes",
+   "items": [
+    "Metal Support Assemblies",
+    "Non Load bearing Wall Framing",
+    "Plaster & Gypsum Board",
+    "Backing boards & underlayment",
+    "Tile",
+    "Terrazzo",
+    "Ceilings",
+    "Flooring",
+    "Wall finishes",
+    "Acoustical Wall finishes",
+    "Acoustical Treatment",
+    "Paints & Coatings"
+   ]
+  },
+  {
+   "name": "Specialties",
+   "items": [
+    "Compartments & Cubicles",
+    "Louvers & Vents",
+    "Wall & Corner Guards",
+    "Fireplaces & Stoves",
+    "Lockers",
+    "Fire Protection Specialties",
+    "Partitions",
+    "Toilet, bath & Laundry Specialties"
+   ]
+  },
+  {
+   "name": "Special Construction",
+   "items": [
+    "Swimming Pools",
+    "Fire Suppression"
+   ]
+  },
+  {
+   "name": "Conveying Systems",
+   "items": [
+    "Elevators & Moving Walks",
+    "Lifts",
+    "Hoists & Cranes",
+    "Scaffolding"
+   ]
+  },
+  {
+   "name": "Mechanical",
+   "items": [
+    "Sprinkler Systems",
+    "Plumbing Systems",
+    "Heating Boilers & Accessories",
+    "HVAC",
+    "Instrumentation & Controls"
+   ]
+  },
+  {
+   "name": "Electrical",
+   "items": [
+    "Electrical",
+    "Communication",
+    "Fire Alarm system",
+    "Sound & Video"
+   ]
+  }
+ ],
+ "members": [
+  {
+   "name": "FRPO",
+   "src": "members/frpo.webp",
+   "w": 425,
+   "h": 240
+  },
+  {
+   "name": "ComplyWorks",
+   "src": "members/complyworks.webp",
+   "w": 480,
+   "h": 154
+  },
+  {
+   "name": "OCA",
+   "src": "members/oca.webp",
+   "w": 210,
+   "h": 240
+  },
+  {
+   "name": "OGCA",
+   "src": "members/ogca.webp",
+   "w": 480,
+   "h": 94
+  },
+  {
+   "name": "TCA",
+   "src": "members/tca.webp",
+   "w": 411,
+   "h": 240
+  },
+  {
+   "name": "CCI Grand River",
+   "src": "members/ccigrandriver.webp",
+   "w": 480,
+   "h": 161
+  }
+ ]
+}

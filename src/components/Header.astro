@@ -1,0 +1,21 @@
+---
+import { nav, u, company } from '../data/site';
+const path = Astro.url.pathname;
+---
+<header class="hdr" data-hdr transition:persist="hdr">
+  <div class="wrap hdr__row">
+    <a href={u('')} class="hdr__logo" aria-label="Zgemi, home"><img src={u('brand/wordmark-bone.svg')} alt="" width="534" height="98" fetchpriority="high" decoding="sync" /></a>
+    <nav class="hdr__nav" aria-label="Main">
+      {nav.map((n) => <a href={u(n.href)} aria-current={path.startsWith(u(n.href)) ? 'page' : undefined}>{n.label}</a>)}
+    </nav>
+    <a href={u('contact/')} class="btn btn--sm hdr__cta" data-magnetic>Start a project</a>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav" data-burger><span></span><span></span></button>
+  </div>
+</header>
+<nav id="mnav" class="mnav" aria-label="Mobile" transition:persist="mnav">
+  {nav.map((n) => <a class="big" href={u(n.href)}>{n.label}</a>)}
+  <a class="big" href={u('contact/')}>Contact</a>
+  <div style="margin-top:auto;padding-top:32px;color:#9a948a;font-size:15px">
+    <a href={`tel:${company.phoneHref}`}>{company.phone}</a><br /><a href={`mailto:${company.email}`}>{company.email}</a>
+  </div>
+</nav>

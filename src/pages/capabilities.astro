@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+import { capabilities, u } from '../data/site';
+---
+<Base title="Capabilities" description="Every trade division Zgemi manages: site construction, concrete, masonry, metals, carpentry, envelope, doors and glazing, finishes, conveying, mechanical and electrical.">
+  <section class="phero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href={u('')}>Home</a><span>/</span><span>Capabilities</span></nav>
+      <h1 class="display" data-split>Every trade.<br /><span style="color:var(--color-cu)">One schedule.</span></h1>
+      <p class="lead" style="margin-top:28px">Zgemi provides design, development, renovation, restoration and remodeling for residential, commercial and industrial buildings. These are the divisions we plan, sequence and manage on site.</p>
+    </div>
+  </section>
+  <section class="sec light" data-shift>
+    <div class="wrap">
+      <div class="caps">
+        {capabilities.map((c, i) => (<details class="cap" open={i < 2} data-rv><summary><small>{String(i + 1).padStart(2, '0')}</small>{c.name}<i></i></summary><ul>{c.items.map((it) => <li>{it}</li>)}</ul></details>))}
+      </div>
+    </div>
+  </section>
+</Base>
