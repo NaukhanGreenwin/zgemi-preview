@@ -8,19 +8,19 @@ const pillars = [
   { t: 'Sustainability', d: 'Giving back to the community, choosing sustainable solutions, and running a workplace built on ethical values.' },
 ];
 const story = [
-  { k: 'Brampton', t: 'Rooted in Brampton', d: 'Head office at 100 Wilkinson Road, Brampton, Ontario — home base for the project managers and site teams.', n: 'commercial-00-0' },
-  { k: '20+ years', t: 'Two decades of building', d: 'More than twenty years designing, developing, renovating, restoring and remodeling residential, commercial and industrial buildings.', n: 'hospitality-00-0' },
-  { k: `${offices.length} offices`, t: 'Coast to coast', d: `${offices.map((o) => o.city).join(', ')}. One standard in every region.`, n: 'institutional-01-0' },
-  { k: '1,000+', t: 'Over a thousand projects', d: 'Hotels, offices, clinics, retail, residences and ground-up developments — and counting.', n: 'new-development-01-0' },
-  { k: 'Beyond Canada', t: 'Carried abroad', d: 'The same corporate values now guide work outside the country, including the Kackar Hotel.', n: 'international-00-0' },
+  { k: 'Brampton', t: 'Rooted in Brampton', d: 'Head office at 100 Wilkinson Road, Brampton, Ontario — home base for the project managers and site teams.', n: 'ai-crew' },
+  { k: '20+ years', t: 'Two decades of building', d: 'More than twenty years designing, developing, renovating, restoring and remodeling residential, commercial and industrial buildings.', n: 'ai-millwork' },
+  { k: `${offices.length} offices`, t: 'Coast to coast', d: `${offices.map((o) => o.city).join(', ')}. One standard in every region.`, n: 'ai-tower' },
+  { k: '1,000+', t: 'Over a thousand projects', d: 'Hotels, offices, clinics, retail, residences and ground-up developments — and counting.', n: 'ai-office' },
+  { k: 'Beyond Canada', t: 'Carried abroad', d: 'The same corporate values now guide work outside the country, including the Kackar Hotel.', n: 'ai-curtain' },
 ];
-const grid = ['hospitality-01-0', 'commercial-01-0', 'residential-00-0', 'retail-00-0', 'institutional-00-0', 'new-development-00-0', 'commercial-02-0', 'hospitality-03-0'];
+const grid = ['ai-office', 'ai-residential', 'ai-institutional', 'ai-restaurant', 'ai-retail', 'ai-millwork', 'ai-curtain', 'ai-crew'];
 const arrow = `<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5"/></svg>`;
 ---
 <Base title="About" description="Zgemi is a Brampton-based full-service general contractor and construction management firm with more than 20 years of experience and 1,000+ completed projects.">
   <!-- pinned hero: framed photo zooms to full bleed, copy overlays -->
   <section class="zstage" data-zpin aria-labelledby="about-h">
-    <div class="zstage__frame" data-zpin-frame><Img n="hospitality-09-0" alt="Hotel suite renovated by Zgemi" sizes="100vw" eager /></div>
+    <div class="zstage__frame" data-zpin-frame><Img n="ai-lobby" alt="Contemporary hotel lobby with sculptural brass lighting" sizes="100vw" eager /></div>
     <div class="zstage__veil" data-zpin-veil></div>
     <div class="wrap zstage__top" data-zpin-out>
       <nav class="crumbs" aria-label="Breadcrumb"><a href={u('')}>Home</a><span>/</span><span>About</span></nav>
@@ -68,7 +68,7 @@ const arrow = `<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentC
               <h3>{s.t}</h3>
               <p>{s.d}</p>
             </div>
-            <div class="tl__ph" data-tphoto data-skew><Img n={s.n} alt={`${s.t} — Zgemi project photo`} sizes="(min-width:1024px) 40vw, 100vw" /></div>
+            <div class="tl__ph" data-tphoto data-skew><Img n={s.n} alt="" sizes="(min-width:1024px) 40vw, 100vw" /></div>
           </li>
         ))}
         </ol>
@@ -79,9 +79,9 @@ const arrow = `<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentC
   <!-- zoom grid: centre photo grows to full screen -->
   <section class="zgrid" data-zgrid aria-labelledby="zg-h">
     <div class="zgrid__stage" data-zgrid-stage>
-      {grid.slice(0, 4).map((n) => <figure class="zgrid__cell" data-zgrid-cell><Img n={n} alt="Zgemi project" sizes="(min-width:1024px) 22vw, 50vw" /></figure>)}
-      <figure class="zgrid__cell zgrid__hero" data-zgrid-hero><Img n="hospitality-02-0" w={1380} h={1080} alt="Curio Collection by Hilton, Toronto — renovated by Zgemi" sizes="100vw" /><span class="zgrid__veil" data-zgrid-veil></span></figure>
-      {grid.slice(4).map((n) => <figure class="zgrid__cell" data-zgrid-cell><Img n={n} alt="Zgemi project" sizes="(min-width:1024px) 22vw, 50vw" /></figure>)}
+      {grid.slice(0, 4).map((n) => <figure class="zgrid__cell" data-zgrid-cell><Img n={n} alt="" sizes="(min-width:1024px) 22vw, 50vw" /></figure>)}
+      <figure class="zgrid__cell zgrid__hero" data-zgrid-hero><Img n="ai-suite" alt="Modern hotel suite with warm architectural lighting" sizes="100vw" /><span class="zgrid__veil" data-zgrid-veil></span></figure>
+      {grid.slice(4).map((n) => <figure class="zgrid__cell" data-zgrid-cell><Img n={n} alt="" sizes="(min-width:1024px) 22vw, 50vw" /></figure>)}
     </div>
     <div class="wrap zgrid__copy">
       <h2 id="zg-h" class="h2" data-zgrid-copy>1,000+ projects<br />and counting.</h2>
@@ -114,7 +114,7 @@ const arrow = `<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentC
 
   <!-- closing CTA: full-bleed photo zooms out into a frame -->
   <section class="zout" data-zout aria-labelledby="cta-h">
-    <div class="zout__frame" data-zout-frame><Img n="new-development-03-0" w={1600} h={1060} alt="9 Woodlawn office building by Zgemi" sizes="100vw" /></div>
+    <div class="zout__frame" data-zout-frame><Img n="ai-tower" alt="Glass and steel tower under construction at golden hour" sizes="100vw" /></div>
     <div class="zout__copy wrap">
       <p class="eyebrow" data-zout-copy style="color:#e8e2d8">Twenty years in</p>
       <h2 id="cta-h" class="h2" data-zout-copy style="margin-top:18px;max-width:12ch">Start the next one with us.</h2>

@@ -1,7 +1,19 @@
 ---
-import { img, srcset } from '../data/site';
+import { img, srcset, u } from '../data/site';
+import ai from '../data/ai.json';
 interface Props { n: string; w?: number; h?: number; alt: string; sizes?: string; eager?: boolean; class?: string; }
 const { n, w = 1600, h = 1067, alt, sizes = '(min-width: 1024px) 50vw, 100vw', eager = false, class: cls = '' } = Astro.props;
+const isAi = n.startsWith('ai-');
+const meta = isAi ? (ai as Record<string, { ws: number[]; w: number; h: number }>)[n.slice(3)] : null;
+const set = (ext: string) => meta!.ws.map((x) => `${u(`img/${n}-${x}.${ext}`)} ${x}w`).join(', ');
 ---
-<img src={img(n, 1600)} srcset={srcset(n)} sizes={sizes} width={w} height={h} alt={alt}
-  loading={eager ? 'eager' : 'lazy'} decoding={eager ? 'sync' : 'async'} fetchpriority={eager ? 'high' : 'auto'} class={cls} />
+{isAi && meta ? (
+  <picture style="display:contents">
+    <source type="image/avif" srcset={set('avif')} sizes={sizes} />
+    <img src={u(`img/${n}-1920.webp`)} srcset={set('webp')} sizes={sizes} width={1920} height={Math.round(1920 * meta.h / meta.w)} alt={alt}
+      loading={eager ? 'eager' : 'lazy'} decoding={eager ? 'sync' : 'async'} fetchpriority={eager ? 'high' : 'auto'} class={cls} />
+  </picture>
+) : (
+  <img src={img(n, 1600)} srcset={srcset(n)} sizes={sizes} width={w} height={h} alt={alt}
+    loading={eager ? 'eager' : 'lazy'} decoding={eager ? 'sync' : 'async'} fetchpriority={eager ? 'high' : 'auto'} class={cls} />
+)}

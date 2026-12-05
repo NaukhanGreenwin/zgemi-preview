@@ -1,0 +1,167 @@
+{
+ "lobby": {
+  "ws": [
+   640,
+   960,
+   1280,
+   1920,
+   2560,
+   3840,
+   5120
+  ],
+  "w": 12288,
+  "h": 6912,
+  "master": "/Users/jessica/hermes-workspace/outbound/zgemi-site/gen/masters-12k/lobby-12k.jpg",
+  "cand": "lobby-s7.png"
+ },
+ "suite": {
+  "ws": [
+   640,
+   960,
+   1280,
+   1920,
+   2560,
+   3840,
+   5120
+  ],
+  "w": 12288,
+  "h": 6912,
+  "master": "/Users/jessica/hermes-workspace/outbound/zgemi-site/gen/masters-12k/suite-12k.jpg",
+  "cand": "suite-s7.png"
+ },
+ "tower": {
+  "ws": [
+   640,
+   960,
+   1280,
+   1920,
+   2560,
+   3840,
+   5120
+  ],
+  "w": 12288,
+  "h": 6912,
+  "master": "/Users/jessica/hermes-workspace/outbound/zgemi-site/gen/masters-12k/tower-12k.jpg",
+  "cand": "tower-s7.png"
+ },
+ "crew": {
+  "ws": [
+   640,
+   960,
+   1280,
+   1920,
+   2560,
+   3840,
+   5120
+  ],
+  "w": 12288,
+  "h": 6912,
+  "master": "/Users/jessica/hermes-workspace/outbound/zgemi-site/gen/masters-12k/crew-12k.jpg",
+  "cand": "crew-s7.png"
+ },
+ "millwork": {
+  "ws": [
+   640,
+   960,
+   1280,
+   1920,
+   2560,
+   3840,
+   5120
+  ],
+  "w": 12288,
+  "h": 6912,
+  "master": "/Users/jessica/hermes-workspace/outbound/zgemi-site/gen/masters-12k/millwork-12k.jpg",
+  "cand": "millwork-s7.png"
+ },
+ "office": {
+  "ws": [
+   640,
+   960,
+   1280,
+   1920,
+   2560,
+   3840,
+   5120
+  ],
+  "w": 12288,
+  "h": 6912,
+  "master": "/Users/jessica/hermes-workspace/outbound/zgemi-site/gen/masters-12k/office-12k.jpg",
+  "cand": "office-s7.png"
+ },
+ "restaurant": {
+  "ws": [
+   640,
+   960,
+   1280,
+   1920,
+   2560,
+   3840,
+   5120
+  ],
+  "w": 12288,
+  "h": 6912,
+  "master": "/Users/jessica/hermes-workspace/outbound/zgemi-site/gen/masters-12k/restaurant-12k.jpg",
+  "cand": "restaurant-s7.png"
+ },
+ "curtain": {
+  "ws": [
+   640,
+   960,
+   1280,
+   1920,
+   2560,
+   3840,
+   5120
+  ],
+  "w": 12288,
+  "h": 6912,
+  "master": "/Users/jessica/hermes-workspace/outbound/zgemi-site/gen/masters-12k/curtain-12k.jpg",
+  "cand": "curtain-s7.png"
+ },
+ "residential": {
+  "ws": [
+   640,
+   960,
+   1280,
+   1920,
+   2560,
+   3840,
+   5120
+  ],
+  "w": 12288,
+  "h": 6853,
+  "master": "/Users/jessica/hermes-workspace/outbound/zgemi-site/gen/masters-12k/residential-12k.jpg",
+  "cand": "residential-s7.png"
+ },
+ "institutional": {
+  "ws": [
+   640,
+   960,
+   1280,
+   1920,
+   2560,
+   3840,
+   5120
+  ],
+  "w": 12288,
+  "h": 6853,
+  "master": "/Users/jessica/hermes-workspace/outbound/zgemi-site/gen/masters-12k/institutional-12k.jpg",
+  "cand": "institutional-s7.png"
+ },
+ "retail": {
+  "ws": [
+   640,
+   960,
+   1280,
+   1920,
+   2560,
+   3840,
+   5120
+  ],
+  "w": 12288,
+  "h": 6853,
+  "master": "/Users/jessica/hermes-workspace/outbound/zgemi-site/gen/masters-12k/retail-12k.jpg",
+  "cand": "retail-s7.png"
+ }
+}

@@ -8,14 +8,14 @@ import { sectors, u } from '../../data/site';
     <div class="wrap">
       <nav class="crumbs" aria-label="Breadcrumb"><a href={u('')}>Home</a><span>/</span><span>Projects</span></nav>
       <h1 class="display" data-split>The work.</h1>
-      <p class="lead" style="margin-top:28px">{sectors.reduce((a, s) => a + s.projects.length, 0)} projects across seven sectors. Every photo on this site comes from a Zgemi job.</p>
+      <p class="lead" style="margin-top:28px">{sectors.reduce((a, s) => a + s.projects.length, 0)} projects across seven sectors. Every project gallery shows real Zgemi work.</p>
     </div>
   </section>
   <section class="sec--tight" style="padding-top:0">
     <div class="wrap rail">
       {sectors.map((s, i) => (
         <a class="scard" href={u(`projects/${s.slug}/`)} data-zoom>
-          <Img n={s.cover.n} w={s.cover.w} h={s.cover.h} alt={`${s.title} project by Zgemi`} sizes="(min-width:640px) 50vw, 100vw" eager={i < 2} />
+          <Img n={s.cover.n} w={s.cover.w} h={s.cover.h} alt={`${s.title} — Zgemi sector`} sizes="(min-width:640px) 50vw, 100vw" eager={i < 2} />
           <span class="scard__n">{String(i + 1).padStart(2, '0')}</span>
           <span class="scard__c">{s.projects.length} {s.projects.length === 1 ? 'project' : 'projects'}</span>
           <div class="scard__t"><p class="tag" style="color:#e2b48f">{s.kicker}</p><h2 class="h3" style="margin-top:8px;font-size:clamp(1.8rem,1.3rem + 1.4vw,2.6rem)">{s.title}</h2></div>

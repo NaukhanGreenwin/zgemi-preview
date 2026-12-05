@@ -139,6 +139,11 @@
     }
    ],
    "cover": {
+    "n": "ai-tower",
+    "w": 1920,
+    "h": 1080
+   },
+   "realCover": {
     "n": "new-development-03-0",
     "w": 1600,
     "h": 1060
@@ -563,6 +568,11 @@
     }
    ],
    "cover": {
+    "n": "ai-lobby",
+    "w": 1920,
+    "h": 1080
+   },
+   "realCover": {
     "n": "hospitality-02-0",
     "w": 1380,
     "h": 1080
@@ -1097,6 +1107,11 @@
     }
    ],
    "cover": {
+    "n": "ai-office",
+    "w": 1920,
+    "h": 1080
+   },
+   "realCover": {
     "n": "commercial-09-0",
     "w": 1350,
     "h": 1080
@@ -1298,6 +1313,11 @@
     }
    ],
    "cover": {
+    "n": "ai-institutional",
+    "w": 1920,
+    "h": 1080
+   },
+   "realCover": {
     "n": "institutional-00-0",
     "w": 1600,
     "h": 1067
@@ -1666,6 +1686,11 @@
     }
    ],
    "cover": {
+    "n": "ai-residential",
+    "w": 1920,
+    "h": 1080
+   },
+   "realCover": {
     "n": "residential-06-0",
     "w": 1600,
     "h": 1067
@@ -1747,6 +1772,11 @@
     }
    ],
    "cover": {
+    "n": "ai-retail",
+    "w": 1920,
+    "h": 1080
+   },
+   "realCover": {
     "n": "retail-01-0",
     "w": 1600,
     "h": 1066
@@ -1786,6 +1816,11 @@
     }
    ],
    "cover": {
+    "n": "ai-curtain",
+    "w": 1920,
+    "h": 1080
+   },
+   "realCover": {
     "n": "international-00-0",
     "w": 716,
     "h": 404

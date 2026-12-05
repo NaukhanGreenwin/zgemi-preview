@@ -5,9 +5,9 @@ import { sectors, values, members, offices, u, company, capabilities } from '../
 const cover = (s) => s.cover;
 const projectCount = sectors.reduce((a, s) => a + s.projects.length, 0);
 const feats = [
-  { n: 'hospitality-02-0', tag: 'Hospitality · Toronto', t: 'Curio Collection by Hilton', d: 'A full hotel renovation, elevated with brand-new elevators and meeting rooms.', href: 'projects/hospitality/' },
-  { n: 'commercial-09-0', tag: 'Commercial · Guelph', t: 'Ministry meeting room', d: 'A tired government meeting room reworked into a bright, modern boardroom.', href: 'projects/commercial/' },
-  { n: 'residential-06-0', tag: 'Residential · Custom', t: 'Complete design and build', d: 'A custom home taken from first sketch to finished landscape by one team.', href: 'projects/residential/' },
+  { n: 'ai-suite', tag: 'Hospitality', t: 'Hotels, start to finish', d: 'Guest rooms, lobbies, restaurants and back of house — renovated and fitted out while hotels stay open.', href: 'projects/hospitality/' },
+  { n: 'ai-office', tag: 'Commercial', t: 'Workplaces that work', d: 'Offices, boardrooms and public-sector spaces, delivered on schedule with one accountable team.', href: 'projects/commercial/' },
+  { n: 'ai-residential', tag: 'Residential', t: 'Complete design and build', d: 'A custom home taken from first sketch to finished landscape by one team.', href: 'projects/residential/' },
 ];
 ---
 <Base title="Zgemi — General Contractor & Construction Management, Brampton" description="Zgemi is a Brampton-based general contractor and construction manager delivering design–build, renovation and restoration for hospitality, commercial, institutional and residential clients across Canada.">
@@ -51,13 +51,13 @@ const feats = [
   <section class="sec--tight" data-hpin aria-labelledby="sectors-h">
     <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:40px">
       <div><p class="eyebrow">Sectors</p><h2 id="sectors-h" class="h2" style="margin-top:18px" data-split>Seven ways we build.</h2></div>
-      <p style="color:#bdb7ad;max-width:36ch">{projectCount} featured projects, every photo from a real Zgemi site.</p>
+      <p style="color:#bdb7ad;max-width:36ch">{projectCount} featured projects across hospitality, commercial, institutional, residential, retail and new development.</p>
     </div>
     <div class="wrap" style="overflow:visible">
       <div class="rail rail--h" data-htrack>
         {sectors.map((s, i) => (
           <a class="scard" href={u(`projects/${s.slug}/`)}>
-            <Img n={cover(s).n} w={cover(s).w} h={cover(s).h} alt={`${s.title} project by Zgemi`} sizes="(min-width:1024px) 30vw, (min-width:640px) 50vw, 100vw" />
+            <Img n={cover(s).n} w={cover(s).w} h={cover(s).h} alt={`${s.title} — Zgemi sector`} sizes="(min-width:1024px) 30vw, (min-width:640px) 50vw, 100vw" />
             <span class="scard__n">{String(i + 1).padStart(2, '0')}</span>
             <span class="scard__c">{s.projects.length} {s.projects.length === 1 ? 'project' : 'projects'}</span>
             <div class="scard__t"><p class="tag" style="color:#e2b48f">{s.kicker}</p><h3 style="margin-top:8px">{s.title}</h3></div>
@@ -84,15 +84,15 @@ const feats = [
   </section>
 
   <section class="zstage zstage--mid" data-zpin aria-labelledby="inside-h">
-    <div class="zstage__frame" data-zpin-frame><Img n="hospitality-00-0" w={1600} h={1200} alt="Four Points to Marriott Convention, Kingston — Zgemi hospitality project" sizes="100vw" /></div>
+    <div class="zstage__frame" data-zpin-frame><Img n="ai-restaurant" alt="Contemporary hotel restaurant and bar in warm evening light" sizes="100vw" /></div>
     <div class="zstage__veil" data-zpin-veil></div>
     <div class="wrap zstage__top" data-zpin-out>
       <p class="eyebrow">Hospitality</p>
       <h2 id="inside-h" class="display zstage__h" style="margin-top:18px">Inside<br />the work.</h2>
     </div>
     <div class="wrap zstage__over">
-      <p class="tag" data-zpin-over>Hospitality · Kingston</p>
-      <p class="statement" data-zpin-over style="margin-top:16px;max-width:16ch">Four Points to Marriott Convention.</p>
+      <p class="tag" data-zpin-over>Hospitality</p>
+      <p class="statement" data-zpin-over style="margin-top:16px;max-width:16ch">Lobbies, suites and restaurants, finished to standard.</p>
       <a class="btn" data-zpin-over href={u('projects/hospitality/')} data-magnetic style="margin-top:28px">Hospitality projects <Fragment set:html={`<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5"/></svg>`} /></a>
     </div>
   </section>
